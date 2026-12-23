@@ -56,6 +56,6 @@
   },
   "description": "MyFinance - personal finance management web app",
   "engines": {
-    "node": ">=20"
+    "node": ">=24.9"
   }
 }
